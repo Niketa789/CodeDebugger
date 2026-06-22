@@ -226,7 +226,7 @@ const customStyles = {
 
 const [code ,setCode] = useState("");
  
-const ai = new GoogleGenAI({apiKey: "AIzaSyCv7kdFSfk2keClBqAmuWzVzAEc9wKuffI"});
+const ai = new GoogleGenAI({apiKey: import.meta.env.VITE_GEMINI_API_KEY});
 
 const [loading, setLoading] = useState(false);
 const [response, setResponse] = useState("");
